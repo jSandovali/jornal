@@ -1,0 +1,17 @@
+{
+  "name": "Jornal",
+  "short_name": "Jornal",
+  "description": "Registra cada día cuánto te pagaron y lleva la cuenta de lo que te deben.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEF1F6",
+  "theme_color": "#EEF1F6",
+  "icons": [
+    { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
